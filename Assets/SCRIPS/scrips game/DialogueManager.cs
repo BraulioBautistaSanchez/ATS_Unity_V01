@@ -17,9 +17,10 @@ public class DialogueManager : MonoBehaviour
     [Header("Prefabs UI")]
     public GameObject botonDecisionPrefab;
 
-    private void Start()
+    private System.Collections.IEnumerator Start()
     {
-        MostrarDialogo(1); // Inicia en el diálogo ID 1
+        yield return new WaitUntil(() => dbReader.estaLista);
+        MostrarDialogo(1);
     }
 
     private int idSiguienteGuardado = -1;
