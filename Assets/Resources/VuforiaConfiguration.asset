@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -2067402452, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: VuforiaConfiguration
+  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.VuforiaConfiguration
+  vuforia:
+    vuforiaLicenseKey: AdhWYV3/////AAABmdIjNAswkUzzsu8A6AVeT6dEIYxzxebdI5arjiOM9iXLpffLbFKv5zuzOPlPz/S6lDUTNFJr4xpWOFlR7QpZlt98p4JC/2AcwzeyTJgzlWKM8BI7EYsld3mJqjd3I3UI4t6HGHfnmcyjah/bp4o1wk+DLz2XSAEj+AS2QKg/NlfvkfHxi5O88S+HzLtqQYRJi3UcHFMH89rSEgpx5zF75LWEN6vxGLUu/D9q4qaTeQrXuK+gh58k1pqX5xqw7p/znFAgoHvfr96sEzh5GFzXiP+IfanyuSljzOH6BymKOH8mlE3XwaFVRf5szMCLspYynQCIe4hQq+z0K8q000qYrFYURNq1v1T9sf56M5tBa+IF
+    ufoLicenseKey: QWJ4NWlKUC8vLy8vQUFBQUtBN1FINkpJYzBuTGlTemJHZzNIekVkU1NKZDVNMDZKa1pMWUJRTXZmNTlRVUx6aW9vQzZJc1lXZDM4YloydUM0dlZvVXBMVjVvTTdXekZRMXBadktncktNOC91akN5RVNJeVJEVWVYa2Z2cHVXdnhDWGFGYjVyZ2hDaXhWeWp4Q1Z0Y08xQWgrUk1iWDlUVGxXVHBBcS91dTBTYU03RVhtWDRYbWtDZFNuYWVucDNKR3BhTkZGUWRWRk4wS2h6NnNmbDQrSzBNaGF0WlNDVkR3czdVcmJMMW4vTU91Z052d2ZmNkJvVFdQZjNFUFRuY0RmcVdYc1ZNUEcxUWMyVVEyS1VJaHVkSUxMbFhXS3BFaGpkVmZYM0VrL09RM2JIUnNaQjB0aGN4ZzdOOFJuSHlWem43Q09xb0Z1L2RmWnliV05zbEhQQm5BN3BBWUthek45dzE3TEl1VnUrY010VkhVS1N2MUJBbUxaOHQ=
+    delayedInitialization: 0
+    cameraFocusModeSetting: 2
+    cameraDeviceModeSetting: -1
+    maxSimultaneousImageTargets: 1
+    virtualSceneScaleFactor: 1
+    modelTargetRecoWhileExtendedTracked: 1
+    shareRecordingsInITunes: 0
+    logLevel: 0
+    version: 11.4.4
+    eulaAcceptedVersions: '{"Values":["11.4"]}'
+  database:
+    disableModelExtraction: 0
+  plugins:
+    pluginDirectory: asset://Vuforia
+  shaders:
+    depthMaskShader: {fileID: 4800000, guid: 9894afa5f3a5e4bbca625981beb1b20e, type: 3}
+    outlineShader: {fileID: 4800000, guid: 88d3b6b5cf364476ca39fcec255331b1, type: 3}
+    unlitTransparentShader: {fileID: 10750, guid: 0000000000000000f000000000000000, type: 0}
+  runtimeResources:
+    register: {fileID: 11400000, guid: 41fc44d3a90764cc7b50f1019f2d8310, type: 2}
+  videoBackground:
+    numDivisions: 2
+    videoBackgroundShader: {fileID: 4800000, guid: 144dfca22ac584ade9e538e24a5ddded, type: 3}
+    unlitShader: {fileID: 10752, guid: 0000000000000000f000000000000000, type: 0}
+    videoBackgroundEnabled: 1
+  deviceTracker:
+    autoStartTracker: 1
+    arcoreRequirement: 1
+    autoImportArcore: 1
+    thirdPartyARCoreClientDetected: 0
+  playmode:
+    mRecordingPath: 
+    playModeType: 0
+    mSimulatorInputActionAsset: {fileID: -944628639613478452, guid: eae7022f5cfd04e8189b1f372421b225, type: 3}
+  webcam:
+    renderTextureLayer: 30
+  packageInformation:
+    ARFoundationVersion: 

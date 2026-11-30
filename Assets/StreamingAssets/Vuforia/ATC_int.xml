@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="calacoa" size="5.000000 5.307017" />
+    <ImageTarget name="piedras" size="3.000000 2.101124" />
+  </Tracking>
+</QCARConfig>
