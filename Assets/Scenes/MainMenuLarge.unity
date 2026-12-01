@@ -354,17 +354,25 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -110
       objectReference: {fileID: 0}
+    - target: {fileID: 3106282518188250241, guid: afcc19725d0508c4a886b97375aa06e7, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 730794499}
+    - target: {fileID: 3106282518188250241, guid: afcc19725d0508c4a886b97375aa06e7, type: 3}
+      propertyPath: m_RenderMode
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3625915181276861623, guid: afcc19725d0508c4a886b97375aa06e7, type: 3}
       propertyPath: m_Name
       value: landingLarge
       objectReference: {fileID: 0}
     - target: {fileID: 6691806816089516804, guid: afcc19725d0508c4a886b97375aa06e7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -230
+      value: -145.60704
       objectReference: {fileID: 0}
     - target: {fileID: 6691806816089516804, guid: afcc19725d0508c4a886b97375aa06e7, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 107
+      value: -6.1476364
       objectReference: {fileID: 0}
     - target: {fileID: 6857955339736941074, guid: afcc19725d0508c4a886b97375aa06e7, type: 3}
       propertyPath: m_Pivot.x

@@ -127,10 +127,42 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 941382218233827503, guid: 8196b3b796d605548a7481c067fe85ba, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 144.94229
+      objectReference: {fileID: 0}
     - target: {fileID: 985347166092925942, guid: 8196b3b796d605548a7481c067fe85ba, type: 3}
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 1698212925}
+    - target: {fileID: 1558314763878792919, guid: 8196b3b796d605548a7481c067fe85ba, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -170.088
+      objectReference: {fileID: 0}
+    - target: {fileID: 1757306574657669246, guid: 8196b3b796d605548a7481c067fe85ba, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 75.138435
+      objectReference: {fileID: 0}
+    - target: {fileID: 3933816478197352754, guid: 8196b3b796d605548a7481c067fe85ba, type: 3}
+      propertyPath: m_fontSize
+      value: 24
+      objectReference: {fileID: 0}
+    - target: {fileID: 3933816478197352754, guid: 8196b3b796d605548a7481c067fe85ba, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 24
+      objectReference: {fileID: 0}
+    - target: {fileID: 5573292334889052494, guid: 8196b3b796d605548a7481c067fe85ba, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 65.324
+      objectReference: {fileID: 0}
+    - target: {fileID: 5573292334889052494, guid: 8196b3b796d605548a7481c067fe85ba, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 335.69275
+      objectReference: {fileID: 0}
+    - target: {fileID: 5573292334889052494, guid: 8196b3b796d605548a7481c067fe85ba, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 250.17691
+      objectReference: {fileID: 0}
     - target: {fileID: 6602406685209536419, guid: 8196b3b796d605548a7481c067fe85ba, type: 3}
       propertyPath: m_LocalPosition.x
       value: -267.13

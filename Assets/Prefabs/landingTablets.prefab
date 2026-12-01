@@ -14,11 +14,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 97110734440110870, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 213.76276
+      value: 232.12503
+      objectReference: {fileID: 0}
+    - target: {fileID: 97110734440110870, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 248.90085
       objectReference: {fileID: 0}
     - target: {fileID: 1578999967139890176, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2283896834599551612, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
       propertyPath: m_Color.b
@@ -38,23 +42,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3747225615162977375, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 340.78
+      value: 357.2357
       objectReference: {fileID: 0}
     - target: {fileID: 3747225615162977375, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 191.71
+      value: 198.67
+      objectReference: {fileID: 0}
+    - target: {fileID: 3747225615162977375, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3747225615162977375, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -0.0027122
+      value: -1.5466511
       objectReference: {fileID: 0}
     - target: {fileID: 3747225615162977375, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0.0023637
+      value: 0.00091934204
       objectReference: {fileID: 0}
     - target: {fileID: 4718935555623052774, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 309
+      value: 333.48422
+      objectReference: {fileID: 0}
+    - target: {fileID: 4718935555623052774, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 248.90091
       objectReference: {fileID: 0}
     - target: {fileID: 5046448546050098574, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
       propertyPath: m_fontColor.b
@@ -74,7 +86,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5346620710960287799, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6638095792744676406, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
       propertyPath: m_Pivot.x
@@ -156,13 +168,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6825391829121268026, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6912189970363028768, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -137
+      value: -134.95212
       objectReference: {fileID: 0}
     - target: {fileID: 6912189970363028768, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 101
+      value: 103.99341
       objectReference: {fileID: 0}
     - target: {fileID: 6993201424380231975, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_StringArgument
@@ -170,7 +186,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8009327580429477633, guid: c415ccc0eb0c26e44b6e5bd5d6e010b8, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
